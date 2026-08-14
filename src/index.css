@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2d5a27;
+  --color-primary-dark: #1e3c1a;
+  --color-primary-light: #3a6d34;
+  --color-primary-soft: #f2f7f1;
+  --color-cream: #fdfbf7;
+  --color-cream-dark: #f5eedf;
+  --color-gold: #c5a059;
+  --color-gold-dark: #a88443;
+  --color-gold-light: #dec18c;
+  --color-gold-soft: #fbf7ef;
+}
+
+@layer base {
+  body {
+    font-family: 'Cairo', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-cream);
+  }
+  
+  /* Arabic serif class for classical scriptures */
+  .font-amiri {
+    font-family: 'Amiri', Georgia, Cambria, "Times New Roman", Times, serif;
+  }
+}
+
+@keyframes softGlowPulse {
+  0%, 100% {
+    box-shadow: 0 0 12px rgba(197, 160, 89, 0.25), 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    border-color: rgba(197, 160, 89, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(197, 160, 89, 0.7), 0 15px 30px -5px rgba(0, 0, 0, 0.15);
+    border-color: rgba(197, 160, 89, 0.95);
+  }
+}
+
+.animate-glow-pulse {
+  animation: softGlowPulse 2.5s infinite ease-in-out;
+}
+
+/* Equalizer Bars Animations behind the photo */
+@keyframes bgEqWave1 {
+  0%, 100% { height: 8px; opacity: 0.5; }
+  50% { height: 34px; opacity: 1; }
+}
+@keyframes bgEqWave2 {
+  0%, 100% { height: 28px; opacity: 0.9; }
+  50% { height: 10px; opacity: 0.4; }
+}
+@keyframes bgEqWave3 {
+  0%, 100% { height: 14px; opacity: 0.6; }
+  50% { height: 42px; opacity: 1; }
+}
+@keyframes bgEqWave4 {
+  0%, 100% { height: 38px; opacity: 1; }
+  50% { height: 12px; opacity: 0.5; }
+}
+@keyframes bgEqWave5 {
+  0%, 100% { height: 10px; opacity: 0.4; }
+  50% { height: 32px; opacity: 0.9; }
+}
+@keyframes bgEqWave6 {
+  0%, 100% { height: 24px; opacity: 0.85; }
+  50% { height: 8px; opacity: 0.4; }
+}
+@keyframes bgEqWave7 {
+  0%, 100% { height: 12px; opacity: 0.5; }
+  50% { height: 36px; opacity: 1; }
+}
+
+.bg-eq-1 { animation: bgEqWave1 0.85s infinite ease-in-out; }
+.bg-eq-2 { animation: bgEqWave2 0.7s infinite ease-in-out 0.1s; }
+.bg-eq-3 { animation: bgEqWave3 1.05s infinite ease-in-out 0.2s; }
+.bg-eq-4 { animation: bgEqWave4 0.78s infinite ease-in-out 0.05s; }
+.bg-eq-5 { animation: bgEqWave5 0.95s infinite ease-in-out 0.25s; }
+.bg-eq-6 { animation: bgEqWave6 0.65s infinite ease-in-out 0.15s; }
+.bg-eq-7 { animation: bgEqWave7 1.1s infinite ease-in-out 0.3s; }
+
+/* Side frequency wings */
+@keyframes sideWave1 {
+  0%, 100% { width: 6px; opacity: 0.5; }
+  50% { width: 22px; opacity: 1; }
+}
+@keyframes sideWave2 {
+  0%, 100% { width: 20px; opacity: 0.9; }
+  50% { width: 8px; opacity: 0.4; }
+}
+@keyframes sideWave3 {
+  0%, 100% { width: 10px; opacity: 0.6; }
+  50% { width: 26px; opacity: 1; }
+}
+
+.side-eq-1 { animation: sideWave1 0.8s infinite ease-in-out; }
+.side-eq-2 { animation: sideWave2 0.6s infinite ease-in-out 0.15s; }
+.side-eq-3 { animation: sideWave3 0.95s infinite ease-in-out 0.25s; }
+
+/* Mini player background equalizer */
+@keyframes miniBgEq1 {
+  0%, 100% { height: 3px; opacity: 0.5; }
+  50% { height: 14px; opacity: 1; }
+}
+@keyframes miniBgEq2 {
+  0%, 100% { height: 12px; opacity: 0.9; }
+  50% { height: 4px; opacity: 0.4; }
+}
+@keyframes miniBgEq3 {
+  0%, 100% { height: 6px; opacity: 0.6; }
+  50% { height: 16px; opacity: 1; }
+}
+@keyframes miniBgEq4 {
+  0%, 100% { height: 14px; opacity: 1; }
+  50% { height: 5px; opacity: 0.5; }
+}
+@keyframes miniBgEq5 {
+  0%, 100% { height: 4px; opacity: 0.4; }
+  50% { height: 12px; opacity: 0.9; }
+}
+
+.mini-bg-eq-1 { animation: miniBgEq1 0.75s infinite ease-in-out; }
+.mini-bg-eq-2 { animation: miniBgEq2 0.6s infinite ease-in-out 0.1s; }
+.mini-bg-eq-3 { animation: miniBgEq3 0.9s infinite ease-in-out 0.2s; }
+.mini-bg-eq-4 { animation: miniBgEq4 0.7s infinite ease-in-out 0.05s; }
+.mini-bg-eq-5 { animation: miniBgEq5 0.85s infinite ease-in-out 0.15s; }
+
+/* Custom scrollbar to match the spiritual aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cream-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-dark);
+}
+
